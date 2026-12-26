@@ -40,3 +40,5 @@ footer dt{opacity:.8;font-size:15px}footer dd{margin:0 0 14px;font-size:19px;ove
 .gal{grid-template-columns:repeat(auto-fill,minmax(min(46%,230px),1fr))}
 .gal figcaption{font-size:15px}
 @media print{.job.b .gal{max-width:none;grid-template-columns:repeat(4,minmax(0,1fr))}}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px}.lang{display:flex;flex:none;border:1px solid var(--navy);border-radius:8px;overflow:hidden}.lang a{display:grid;place-items:center;min-width:48px;min-height:44px;font:500 16px var(--head);color:var(--navy);text-decoration:none}.lang a:hover{background:#e8eef8}.lang a[aria-current]{background:var(--navy);color:#fff}.lang a:focus-visible{outline-offset:-4px}
+@media print{.lang{display:none}}
